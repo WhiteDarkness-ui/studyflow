@@ -32,14 +32,3 @@ python3 -m http.server 8000
 # then open http://localhost:8000 in your browser
 ```
 
-## Notes for submission
-- Include this repository link or a short demo video.
-- To be eligible for prizes, join the Build4Students Discord as required by the hackathon.
-
-## Next steps (ideas)
-- Add account sync (GitHub/Google) so tasks persist across devices.
-- Add automatic session history and analytics (time spent per course).
-- Add teammate pairing / study-group matching.
-
----
-Built during a hackathon submission. If you want, I can push this to a GitHub repo and create a short demo video.
