@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>StudyFlow — Student Task + Pomodoro</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <header class="app-header">
+      <h1>StudyFlow</h1>
+      <p class="tag">Task manager + Pomodoro timer for students</p>
+    </header>
+
+    <main class="container">
+      <section class="tasks">
+        <h2>Tasks</h2>
+        <form id="task-form" class="task-form">
+          <input id="task-title" placeholder="Task title (e.g., Read chapter 5)" required />
+          <input id="task-course" placeholder="Course / Subject (optional)" />
+          <input id="task-estimate" type="number" min="1" placeholder="Est. mins" />
+          <button type="submit">Add Task</button>
+        </form>
+
+        <ul id="task-list" class="task-list"></ul>
+      </section>
+
+      <section class="timer">
+        <h2>Pomodoro Timer</h2>
+        <div class="timer-display">
+          <div id="timer-label">Work</div>
+          <div id="timer-mins">25</div>
+          <div id="timer-sep">:</div>
+          <div id="timer-secs">00</div>
+        </div>
+
+        <div class="timer-controls">
+          <button id="start-btn">Start</button>
+          <button id="pause-btn">Pause</button>
+          <button id="reset-btn">Reset</button>
+        </div>
+
+        <div class="timer-settings">
+          <label>Work <input id="work-mins" type="number" min="1" value="25" /></label>
+          <label>Short <input id="short-mins" type="number" min="1" value="5" /></label>
+          <label>Long <input id="long-mins" type="number" min="1" value="15" /></label>
+        </div>
+
+        <div class="link-task">
+          <label>Link to task: <select id="link-task-select"><option value="">(none)</option></select></label>
+        </div>
+      </section>
+    </main>
+
+    <footer class="app-footer">
+      <small>Built for Build4Students — improve your study flow.</small>
+    </footer>
+
+    <script src="app.js"></script>
+  </body>
+</html>
